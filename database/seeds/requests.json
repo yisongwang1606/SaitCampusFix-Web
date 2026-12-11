@@ -1,0 +1,186 @@
+[
+  {
+    "id": "FIX-0001",
+    "title": "Loose hinge in classroom door",
+    "building": "North Annex",
+    "room": "B-214A",
+    "priority": "High",
+    "assigneeId": "TECH-03",
+    "status": "Ready for review",
+    "reporterId": "REP-001",
+    "description": "Door catches when closing. Hinge plate is loose.",
+    "repairNote": "Replaced the hinge and verified ten open/close cycles.",
+    "publicSummary": "Hinge replaced. Door opens and closes normally.",
+    "repairComplete": true,
+    "revision": 1,
+    "history": [
+      {
+        "action": "Request created",
+        "by": "REP-001",
+        "at": "2026-10-07T15:00:00.000Z",
+        "public": true
+      }
+    ]
+  },
+  {
+    "id": "FIX-0002",
+    "title": "Unstable wall shelf",
+    "building": "Library",
+    "room": "L-102",
+    "priority": "High",
+    "assigneeId": "TECH-02",
+    "status": "Ready for review",
+    "reporterId": "REP-002",
+    "description": "The wall-mounted shelf shifts when books are placed on it. Both support brackets and the wall anchors need to be checked before the shelf is used again.",
+    "repairNote": "Secured both brackets. Shelf is stable after repeat checks.",
+    "publicSummary": "Shelf brackets secured and checked.",
+    "repairComplete": true,
+    "revision": 1,
+    "history": [
+      {
+        "action": "Request created",
+        "by": "REP-002",
+        "at": "2026-10-07T15:00:00.000Z",
+        "public": true
+      }
+    ]
+  },
+  {
+    "id": "FIX-0003",
+    "title": "Flickering ceiling lamp",
+    "building": "Student Centre",
+    "room": "S-201",
+    "priority": "Normal",
+    "assigneeId": "TECH-01",
+    "status": "Ready for review",
+    "reporterId": "REP-001",
+    "description": "Routine maintenance requested: flickering ceiling lamp.",
+    "repairNote": "Replaced lamp. No flicker during the repeat check.",
+    "publicSummary": "Lamp replaced and checked.",
+    "repairComplete": true,
+    "revision": 1,
+    "history": [
+      {
+        "action": "Request created",
+        "by": "REP-001",
+        "at": "2026-10-07T15:00:00.000Z",
+        "public": true
+      }
+    ]
+  },
+  {
+    "id": "FIX-0004",
+    "title": "Loose handrail bracket",
+    "building": "North Annex",
+    "room": "B-101",
+    "priority": "High",
+    "assigneeId": "TECH-03",
+    "status": "Ready for review",
+    "reporterId": "REP-002",
+    "description": "Routine maintenance requested: loose handrail bracket.",
+    "repairNote": "Bracket adjusted. Repeat check is pending.",
+    "publicSummary": "Repair is being checked.",
+    "repairComplete": false,
+    "revision": 1,
+    "history": [
+      {
+        "action": "Request created",
+        "by": "REP-002",
+        "at": "2026-10-07T15:00:00.000Z",
+        "public": true
+      }
+    ]
+  },
+  {
+    "id": "FIX-0005",
+    "title": "Cabinet handle repair",
+    "building": "Library",
+    "room": "L-206",
+    "priority": "Low",
+    "assigneeId": "TECH-02",
+    "status": "Ready for review",
+    "reporterId": "REP-001",
+    "description": "Routine maintenance requested: cabinet handle repair.",
+    "repairNote": "Handle replaced and checked.",
+    "publicSummary": "",
+    "repairComplete": true,
+    "revision": 1,
+    "history": [
+      {
+        "action": "Request created",
+        "by": "REP-001",
+        "at": "2026-10-07T15:00:00.000Z",
+        "public": true
+      }
+    ]
+  },
+  {
+    "id": "FIX-0006",
+    "title": "Door closer adjustment",
+    "building": "Student Centre",
+    "room": "S-105",
+    "priority": "Normal",
+    "assigneeId": "TECH-03",
+    "status": "Assigned",
+    "reporterId": "REP-002",
+    "description": "Routine maintenance requested: door closer adjustment.",
+    "repairNote": "",
+    "publicSummary": "Assigned to a technician.",
+    "repairComplete": false,
+    "revision": 1,
+    "history": [
+      {
+        "action": "Request created",
+        "by": "REP-002",
+        "at": "2026-10-07T15:00:00.000Z",
+        "public": true
+      }
+    ]
+  },
+  {
+    "id": "FIX-0007",
+    "title": "Leaking faucet",
+    "building": "North Annex",
+    "room": "B-112",
+    "priority": "Not set",
+    "assigneeId": "",
+    "status": "Unassigned",
+    "reporterId": "REP-001",
+    "description": "Routine maintenance requested: leaking faucet.",
+    "repairNote": "",
+    "publicSummary": "Awaiting review and assignment.",
+    "repairComplete": false,
+    "revision": 1,
+    "history": [
+      {
+        "action": "Request created",
+        "by": "REP-001",
+        "at": "2026-10-07T15:00:00.000Z",
+        "public": true
+      }
+    ]
+  },
+  {
+    "id": "FIX-0041",
+    "title": "Missing location for shelf repair",
+    "building": "North Annex",
+    "room": "",
+    "priority": "Not set",
+    "assigneeId": "TECH-03",
+    "status": "Ready for review",
+    "reporterId": "REP-007",
+    "description": "Routine maintenance requested: missing location for shelf repair.",
+    "repairNote": "Possible duplicate of FIX-0019. Repeat check pending.",
+    "publicSummary": "",
+    "repairComplete": false,
+    "revision": 8,
+    "history": [
+      {
+        "action": "Request created",
+        "by": "REP-007",
+        "at": "2026-10-07T15:00:00.000Z",
+        "public": true
+      }
+    ]
+  }
+]
