@@ -1,0 +1,120 @@
+/* Reference-specific navigation skin, sharing the workspace canvas color. */
+.home-shell > .app-header {
+  padding: 36px 8px 20px;
+  background: var(--color-canvas) url('/assets/tech/sidebar-circuit.png') left top / auto 100% no-repeat;
+  border: 0;
+  border-radius: 0;
+}
+.home-shell > .app-header .brand {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  align-items: start;
+  gap: 9px;
+  padding: 8px 0 36px 12px;
+}
+.home-shell > .app-header .brand-icon { display: block; width: 26px; height: 28px; object-fit: contain; }
+.home-shell > .app-header .brand-copy { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.home-shell > .app-header .wordmark { font-size: clamp(12.5px, .94vw, 15.3px); line-height: 1.2; letter-spacing: -.045em; }
+.home-shell > .app-header .wordmark > span { color: #00cafa; }
+.home-shell > .app-header .brand-description { font-size: clamp(10px, .71vw, 11.5px); line-height: 1.4; white-space: nowrap; }
+.home-shell > .app-header .main-nav { gap: 14px; }
+.home-shell > .app-header .main-nav button {
+  position: relative;
+  isolation: isolate;
+  min-height: 54px;
+  padding: 12px 14px 12px 24px;
+  gap: 14px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #b5d9ef;
+  font-size: 14px;
+  box-shadow: none;
+  transition: color 240ms ease;
+}
+.home-shell > .app-header .main-nav button::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: url('/assets/tech/sidebar-active.png') center / 102% 134% no-repeat;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 240ms ease;
+}
+.home-shell > .app-header .main-nav button[aria-current] { color: #d7f2ff; }
+.home-shell > .app-header .main-nav button[aria-current]::before { opacity: .8; }
+.home-shell > .app-header .main-nav button:not(:disabled):hover { filter: none; }
+.home-shell > .app-header .main-nav button:not([aria-current]):focus-visible::before { opacity: .55; }
+.home-shell > .app-header .main-nav button:focus-visible { outline-offset: -3px; }
+.home-shell > .app-header .main-nav svg { width: 22px; height: 22px; color: #a6d9f6; transition: color 240ms ease; }
+.home-shell > .app-header .main-nav button[aria-current] svg { color: #b8eeff; }
+@media (hover: hover) {
+  .home-shell > .app-header .main-nav button:not([aria-current]):hover { color: #d7f2ff; }
+  .home-shell > .app-header .main-nav button:not([aria-current]):hover::before { opacity: .55; }
+  .home-shell > .app-header .main-nav button:not([aria-current]):hover svg { color: #b8eeff; }
+}
+@media (min-width: 761px) {
+  .home-shell > .app-header .main-nav { margin-right: -12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-shell > .app-header .main-nav button,
+  .home-shell > .app-header .main-nav button::before,
+  .home-shell > .app-header .main-nav svg { transition: none; }
+}
+.home-shell > .app-header .identity { margin: auto 8px 0; gap: 14px; padding-top: 20px; }
+.home-shell > .app-header .role-control label { margin-bottom: 6px; font-size: 12px; }
+.home-shell > .app-header .role-control select { background-color: #0b2333; border-color: #365f78; min-height: 40px; font-size: 14px; padding: 8px 10px; }
+.home-shell > .app-header .profile-row { gap: 13px; padding-left: 4px; }
+.home-shell > .app-header .avatar { width: 38px; height: 38px; flex-shrink: 0; background: #167bed; border-color: #359aff; box-shadow: 0 0 12px #007dff35; }
+
+@media (min-width: 761px) and (max-width: 1100px) {
+  .home-shell > .app-header { padding-left: 6px; padding-right: 6px; }
+  .home-shell > .app-header .brand { grid-template-columns: 22px minmax(0, 1fr); gap: 6px; padding-left: 2px; }
+  .home-shell > .app-header .brand-icon { width: 22px; height: 24px; }
+  .home-shell > .app-header .wordmark { font-size: 12.5px; }
+  .home-shell > .app-header .brand-description { font-size: 9px; }
+  .home-shell > .app-header .main-nav button { padding-left: 13px; padding-right: 5px; gap: 8px; font-size: 12px; }
+  .home-shell > .app-header .main-nav svg { width: 19px; height: 19px; }
+  .home-shell > .app-header .identity { margin-left: 5px; margin-right: 5px; }
+  .home-shell > .app-header .profile-row { gap: 8px; padding-left: 0; }
+}
+@media (max-width: 760px) {
+  .home-shell > .app-header { padding: 18px 16px 0; border: 0; }
+  .home-shell > .app-header .brand { padding: 8px 8px 20px 0; grid-template-columns: 24px minmax(0, 1fr); gap: 7px; }
+  .home-shell > .app-header .brand-icon { width: 24px; height: 26px; }
+  .home-shell > .app-header .wordmark { font-size: 16px; }
+  .home-shell > .app-header .brand-description { font-size: 10px; }
+  .home-shell > .app-header .main-nav { gap: 0; }
+  .home-shell > .app-header .main-nav button { min-height: 48px; padding: 12px 6px; gap: 7px; font-size: 12px; }
+  .home-shell > .app-header .main-nav svg { width: 16px; height: 16px; }
+  .home-shell > .app-header .identity { margin: 0; padding: 0; gap: 8px; }
+  .home-shell > .app-header .role-control select { font-size: 13px; min-height: 44px; }
+  .home-shell > .app-header .profile-row { gap: 0; padding: 0; }
+  .home-shell > .app-header .avatar { display: none; }
+}
+@media (max-width: 360px) {
+  .home-shell > .app-header .brand { grid-template-columns: 20px minmax(0,1fr); gap: 5px; }
+  .home-shell > .app-header .brand-icon { width: 20px; height: 22px; }
+  .home-shell > .app-header .wordmark { font-size: 13px; }
+  .home-shell > .app-header .brand-description { font-size: 9px; }
+  .home-shell > .app-header .main-nav button { font-size: 11px; gap: 5px; }
+}
+
+@media (max-width: 640px) {
+  .home-shell > .app-header .main-nav:has(> :nth-child(4)) {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+  }
+  .home-shell > .app-header .main-nav:has(> :nth-child(4)) button {
+    flex-direction: column;
+    white-space: normal;
+    justify-content: flex-start;
+    min-width: 0;
+    padding: 8px 2px;
+    gap: 3px;
+    text-align: center;
+    line-height: 1.25;
+  }
+}

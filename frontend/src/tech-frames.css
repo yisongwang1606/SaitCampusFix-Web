@@ -1,0 +1,38 @@
+/* Native bevelled corners preserve borders, focus rings and control hit areas. */
+.home-shell {
+  --radius-control: 0;
+  --frame-cut: 14px;
+  --control-cut: 8px;
+}
+@supports not (corner-shape: bevel) {
+  .home-shell :is(.request-row, .description-panel, .metadata,
+    .evidence-layout > section, .public-section, .assignment, .activity-list,
+    .demo-section, .modal, .status-badge, .alert, .evidence .evidence-warning,
+    .button, .icon-button, input:not([type='checkbox']), textarea, select) {
+    border-radius: 0;
+  }
+}
+.home-shell input[type='checkbox'] { border-radius: 0; }
+
+@supports (corner-shape: bevel) {
+  .home-shell :is(.description-panel, .metadata,
+    .evidence-layout > section, .public-section, .assignment,
+    .activity-list, .demo-section, .modal) {
+    corner-shape: bevel;
+    border-radius: 0 var(--frame-cut) 0 var(--frame-cut);
+  }
+  .home-shell :is(.request-row, .status-badge, .alert, .evidence .evidence-warning,
+    .button, .icon-button, input:not([type='checkbox']), textarea, select) {
+    corner-shape: bevel;
+    border-radius: 0 var(--control-cut) 0 var(--control-cut);
+  }
+  .home-shell .request-context .status-badge { border-radius: 0 6px 0 6px; }
+  .home-shell .detail-hero h1::before {
+    corner-shape: bevel;
+    border-radius: 0 var(--frame-cut) 0 var(--frame-cut);
+  }
+}
+
+@media (max-width: 760px) {
+  .home-shell { --frame-cut: 10px; --control-cut: 6px; }
+}
